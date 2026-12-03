@@ -1,9 +1,17 @@
 ﻿Console.WriteLine("== Tiny Calculator ==");
 
 Console.Write("Linker Operand: ");
-int.TryParse(Console.ReadLine(), out int a);
+if (int.TryParse(Console.ReadLine(), out int a) == false)
+{
+    Console.WriteLine("Das ist eine ungültige Zahl!");
+    return;
+}
 Console.Write("Recher Operand: ");
-int.TryParse(Console.ReadLine(), out int b);
+if (int.TryParse(Console.ReadLine(), out int b) == false)
+{
+    Console.WriteLine("Das ist eine ungültige Zahl!");
+    return;
+}
 Console.WriteLine($"{a} + {b} = {a + b}");
 
 
