@@ -1,5 +1,7 @@
 ﻿Console.WriteLine("== Tiny Calculator ==");
 
+Console.ForegroundColor = ConsoleColor.Red;
+
 Console.Write("Linker Operand: ");
 if (int.TryParse(Console.ReadLine(), out int a) == false)
 {
@@ -13,5 +15,7 @@ if (int.TryParse(Console.ReadLine(), out int b) == false)
     return;
 }
 Console.WriteLine($"{a} + {b} = {a + b}");
+
+
 
 
